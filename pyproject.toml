@@ -1,0 +1,10 @@
+[project]
+name = "todo-app"
+version = "0.1.0"
+description = "A command-line todo application built with clean architecture"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+todo = "src.cli.main:main"
